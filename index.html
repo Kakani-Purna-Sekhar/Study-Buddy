@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Study Buddy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="floating-shapes" aria-hidden="true">
+    <span class="shape book">📚</span>
+    <span class="shape star">⭐</span>
+    <span class="shape pencil">✏️</span>
+    <span class="shape bulb">💡</span>
+    <span class="shape number">123</span>
+    <span class="shape letter">ABC</span>
+    <span class="shape book second">📘</span>
+    <span class="shape star second">🌟</span>
+  </div>
+
+  <header class="navbar" id="top">
+    <a class="logo" href="#home" aria-label="Study Buddy home">
+      <span class="logo-badge">SB</span>
+      <span>Study Buddy</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <nav class="nav-menu" id="navMenu">
+      <a href="#home">Home</a>
+      <a href="#features">Features</a>
+      <a href="#subjects">Subjects</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-content reveal">
+        <span class="eyebrow">Your colorful AI learning companion</span>
+        <h1>Learning is Fun with AI</h1>
+        <p>Study Buddy turns homework time into an exciting adventure with friendly hints, playful practice, and instant support for every school subject.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#chat">Start Learning</a>
+          <a class="btn btn-secondary" href="#features">Learn More</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-card">
+            <strong id="xpCount">1200</strong>
+            <span>XP</span>
+          </div>
+          <div class="stat-card">
+            <strong id="streakCount">8</strong>
+            <span>Day Streak</span>
+          </div>
+          <div class="stat-card progress-wrap">
+            <div class="progress-head">
+              <strong>Daily Progress</strong>
+              <span id="progressLabel">72%</span>
+            </div>
+            <div class="progress-bar"><span id="progressFill"></span></div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="robot-card floating-card">
+          <div class="robot-top">
+            <span class="robot-eye"></span>
+            <span class="robot-eye"></span>
+          </div>
+          <div class="robot-screen">
+            <span>Hi! I’m Study Buddy</span>
+          </div>
+          <div class="robot-body">
+            <div class="robot-arm left"></div>
+            <div class="robot-headphone"></div>
+            <div class="robot-antenna"></div>
+            <div class="robot-mouth"></div>
+            <div class="robot-arm right"></div>
+          </div>
+          <div class="robot-feet">
+            <span></span>
+            <span></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section fun-strip reveal" aria-label="Daily inspiration">
+      <div class="quote-card">
+        <h2>Daily Quote</h2>
+        <p id="dailyQuote">Small steps every day create big results.</p>
+      </div>
+      <div class="quote-card fun-fact">
+        <h2>Fun Fact</h2>
+        <p id="funFact">The human brain keeps learning new things throughout life.</p>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="section-heading reveal">
+        <span class="eyebrow">Why students love it</span>
+        <h2>Bright features that make learning feel easy</h2>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card reveal">
+          <div class="card-icon bounce">💡</div>
+          <h3>Smart Hints</h3>
+          <p>Helpful clues guide students to the answer without giving away the fun.</p>
+        </article>
+        <article class="feature-card reveal">
+          <div class="card-icon bounce">🪜</div>
+          <h3>Step-by-Step Learning</h3>
+          <p>Complex topics are broken into small steps that are easier to understand.</p>
+        </article>
+        <article class="feature-card reveal">
+          <div class="card-icon bounce">🎯</div>
+          <h3>Daily Practice</h3>
+          <p>Mini challenges help students build strong habits and keep improving daily.</p>
+        </article>
+        <article class="feature-card reveal">
+          <div class="card-icon bounce">🎉</div>
+          <h3>Fun Learning</h3>
+          <p>Colorful visuals and friendly responses keep studying exciting and playful.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="subjects">
+      <div class="section-heading reveal">
+        <span class="eyebrow">Explore subjects</span>
+        <h2>Choose a subject and start learning right away</h2>
+      </div>
+      <div class="subject-grid">
+        <article class="subject-card reveal subject-math">
+          <div class="subject-icon">🔢</div>
+          <h3>Mathematics</h3>
+          <p>Numbers, shapes, and problem solving made friendly.</p>
+        </article>
+        <article class="subject-card reveal subject-science">
+          <div class="subject-icon">🔬</div>
+          <h3>Science</h3>
+          <p>Discover plants, animals, space, and experiments.</p>
+        </article>
+        <article class="subject-card reveal subject-english">
+          <div class="subject-icon">📖</div>
+          <h3>English</h3>
+          <p>Reading, writing, grammar, and creative expression.</p>
+        </article>
+        <article class="subject-card reveal subject-social">
+          <div class="subject-icon">🌍</div>
+          <h3>Social Studies</h3>
+          <p>Learn about people, places, history, and communities.</p>
+        </article>
+        <article class="subject-card reveal subject-cs">
+          <div class="subject-icon">💻</div>
+          <h3>Computer Basics</h3>
+          <p>Beginner-friendly digital skills and tech knowledge.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section chat-section" id="chat">
+      <div class="section-heading reveal">
+        <span class="eyebrow">Ask Study Buddy</span>
+        <h2>Try the AI chat for instant study help</h2>
+      </div>
+      <div class="chat-shell reveal">
+        <div class="chat-header">
+          <div class="chat-status">
+            <span class="status-dot"></span>
+            Study Buddy is ready
+          </div>
+        </div>
+        <div class="chat-window" id="chatWindow" aria-live="polite"></div>
+        <form class="chat-form" id="chatForm">
+          <input id="chatInput" type="text" placeholder='Ask something like “What is photosynthesis?”' autocomplete="off" />
+          <button class="btn btn-primary" type="submit">Send</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="about-card reveal">
+        <div>
+          <span class="eyebrow">About Study Buddy</span>
+          <h2>A cheerful learning space designed for school students</h2>
+        </div>
+        <p>Study Buddy is built to make homework support feel warm, encouraging, and easy to explore. It combines colorful design, playful animations, and simple AI-style study help.</p>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="contact-card reveal">
+        <h2>Stay connected</h2>
+        <p>Follow along, share progress, and keep learning every day.</p>
+        <div class="social-icons">
+          <a href="#top" aria-label="YouTube">▶</a>
+          <a href="#top" aria-label="Instagram">⌁</a>
+          <a href="#top" aria-label="Facebook">f</a>
+          <a href="#top" aria-label="Email">✉</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <a class="back-to-top" href="#top" id="backToTop">Back to Top</a>
+
+  <footer class="footer">
+    <p>© 2026 Study Buddy. Made for curious young learners.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
